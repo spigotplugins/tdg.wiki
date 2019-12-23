@@ -1,1 +1,1 @@
-Welcome to the tdg wiki!
+Welcome to the TDG wiki!
